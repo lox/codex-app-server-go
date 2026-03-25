@@ -1,0 +1,19 @@
+[tools]
+go = "1.26.1"
+golangci-lint = "2.11.3"
+
+[tasks.test]
+description = "Run unit tests"
+run = "go test ./..."
+
+[tasks.vet]
+description = "Run go vet"
+run = "go vet ./..."
+
+[tasks.race]
+description = "Run the race detector"
+run = "go test -race ./..."
+
+[tasks.lint]
+description = "Run golangci-lint"
+run = "golangci-lint run"
